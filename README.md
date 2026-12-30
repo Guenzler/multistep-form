@@ -3,8 +3,6 @@
 ## Project description
 A custom, multistep registration form  built with React and react-hook-form. 
 
-The project is online at https://formapp.guenzler.net/
-
 ## Key Features
 Users can enter their user information across multiple steps. Users can input data for a flexible number of teachers and pupils, adding form fields as needed.  
 
